@@ -52,7 +52,7 @@ INNER JOIN star s ON p.star_id = s.star_id
 INNER JOIN galaxy g ON s.galaxy_id = g.galaxy_id
 INNER JOIN galaxy_type gt ON g.galaxy_type_id = gt.galaxy_type_id
 ORDER BY g.galaxy_id, s.star_id, p.planet_id;
-
+```
 
 
 ## **How to Rebuild the Database**
